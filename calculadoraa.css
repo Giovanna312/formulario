@@ -1,0 +1,139 @@
+/* Geral */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f2f7; /* Um azul claro suave para o fundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container principal da calculadora */
+.calculator-container {
+    background-color: #ffffff; /* Fundo branco para o container */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra mais suave */
+    width: 350px;
+    text-align: center;
+    border: 1px solid #dcdcdc; /* Borda sutil */
+}
+
+/* Título */
+h2 {
+    color: #6a0572; /* Roxo escuro para o título */
+    margin-bottom: 25px;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+/* Campos de input */
+input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #c9a7d3; /* Borda roxa mais clara */
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 18px;
+    text-align: right;
+    color: #4a045c; /* Cor do texto dentro do input */
+    background-color: #f9f4fb; /* Fundo do input */
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #8e24aa; /* Borda mais escura ao focar */
+    box-shadow: 0 0 5px rgba(142, 36, 170, 0.5);
+}
+
+/* Botões de operação */
+button {
+    width: 80px; /* Um pouco mais largos */
+    padding: 14px; /* Um pouco mais de padding */
+    margin: 6px;
+    border: none;
+    border-radius: 8px; /* Cantos mais arredondados */
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+/* Estilos para cada botão roxo */
+button[onclick*="somar"] {
+    background-color: #9c27b0; /* Roxo médio */
+}
+
+button[onclick*="diminuir"] {
+    background-color: #d81b60; /* Roxo avermelhado */
+}
+
+button[onclick*="dividir"] {
+    background-color: #4a148c; /* Roxo escuro */
+}
+
+button[onclick*="multiplicar"] {
+    background-color: #ab47bc; /* Roxo claro */
+}
+
+button:hover {
+    transform: translateY(-2px); /* Efeito de elevação no hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button[onclick*="somar"]:hover { background-color: #8e24aa; }
+button[onclick*="diminuir"]:hover { background-color: #c2185b; }
+button[onclick*="dividir"]:hover { background-color: #311b92; }
+button[onclick*="multiplicar"]:hover { background-color: #9c27b0; }
+
+
+/* Seção de resultado */
+h4 {
+    color: #6a0572; /* Roxo escuro para o título do resultado */
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+#resultado {
+    background-color: #f3e5f5; /* Fundo roxo muito claro para o resultado */
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #4a045c; /* Roxo escuro para o texto do resultado */
+    word-wrap: break-word;
+    border: 1px solid #ce93d8; /* Borda roxa suave para o resultado */
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 420px) {
+    .calculator-container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    button {
+        width: 65px;
+        padding: 12px;
+        font-size: 15px;
+        margin: 4px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    input[type="number"] {
+        font-size: 16px;
+    }
+
+    #resultado {
+        font-size: 20px;
+        padding: 15px;
+    }
+}
